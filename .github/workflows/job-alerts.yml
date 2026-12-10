@@ -31,12 +31,15 @@ jobs:
       - name: Run job scanner & notifier
         run: python3 notify.py
 
-      - name: Commit updated seen.json and ALERTS.md
+      - name: Build GitHub Pages site
+        run: python3 build_site.py
+
+      - name: Commit updated seen.json, ALERTS.md, and docs/index.html
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f seen.json ALERTS.md 2>/dev/null || true
+          git add -f seen.json ALERTS.md docs/index.html 2>/dev/null || true
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update seen.json and ALERTS.md"
+            git commit -m "chore: update seen.json, ALERTS.md, and site"
             git push
           fi
