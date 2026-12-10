@@ -17,43 +17,38 @@ def parse_alerts():
         return []
     jobs = []
     cur_date = ""
-    # Matches lines like: - **Company** — [Title](url) (Location, pay) or similar markdown bullets
-    link_re = re.compile(r"\[([^\]]+)\]\((https?://[^\)]+)\)")
-    bold_re = re.compile(r"\*\*([^*]+)\*\*")
-    tier_re = re.compile(r"\bTier\s+([ABCU])\b|≥ ₹24L|₹18–24L|likely < ₹18L", re.I)
+    link_re = re.compile(r"\[[^\]]+\]\((https?://[^\)]+)\)")
 
     with open(ALERTS, encoding="utf-8") as f:
         for raw in f:
             line = raw.strip()
             if line.startswith("## "):
-                cur_date = line[3:].strip()
+                cur_date = line[3:].split("—")[0].strip()
                 continue
-            if not line.startswith("- "):
+            if not line.startswith("|") or line.startswith("| Company |") or line.startswith("|---"):
                 continue
-            lm = link_re.search(line)
+            cols = [c.strip() for c in line.strip("|").split("|")]
+            if len(cols) < 7:
+                continue
+            company, title, location, min_exp, pay, posted, link_col = cols[:7]
+            lm = link_re.search(link_col)
             if not lm:
                 continue
-            title, url = lm.group(1), lm.group(2)
-            bm = bold_re.search(line)
-            company = bm.group(1) if bm else "Company"
-            rest = line[lm.end():].strip(" —-()")
+            url = lm.group(1)
             tier = "U"
-            tm = tier_re.search(line)
-            if tm:
-                if tm.group(1):
-                    tier = tm.group(1).upper()
-                elif "24" in tm.group(0):
-                    tier = "A"
-                elif "18–24" in tm.group(0):
-                    tier = "B"
-                elif "<" in tm.group(0):
-                    tier = "C"
+            if "24" in pay and "≥" in pay:
+                tier = "A"
+            elif "18–24" in pay or "18-24" in pay:
+                tier = "B"
+            elif "<" in pay:
+                tier = "C"
+            meta = " · ".join(p for p in (location, f"exp: {min_exp}" if min_exp and min_exp != "not stated" else "", pay, f"posted {posted}" if posted else "") if p)
             jobs.append({
-                "date": cur_date,
+                "date": cur_date or posted,
                 "company": company,
                 "title": title,
                 "url": url,
-                "meta": rest,
+                "meta": meta,
                 "tier": tier,
             })
     jobs.reverse()  # newest first
