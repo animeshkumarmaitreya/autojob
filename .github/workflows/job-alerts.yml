@@ -1,0 +1,42 @@
+name: India SDE Job Alerts
+
+on:
+  schedule:
+    - cron: '0 */2 * * *' # Every 2 hours
+  workflow_dispatch:       # Allow manual trigger from GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Create telegram.env from secrets
+        env:
+          TOKEN: ${{ secrets.TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+        run: |
+          printf "TOKEN=%s\nCHAT_ID=%s\n" "$TOKEN" "$CHAT_ID" > telegram.env
+          chmod 600 telegram.env
+
+      - name: Run job scanner & notifier
+        run: python3 notify.py
+
+      - name: Commit updated seen.json and ALERTS.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f seen.json ALERTS.md 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update seen.json and ALERTS.md"
+            git push
+          fi
