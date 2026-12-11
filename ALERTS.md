@@ -1,5 +1,12 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-11 — 2 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| KLA | Associate Specialist, Software Technology Program | Chennai, India | not stated | ₹18–24L | 2026-12-05 | [apply](https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Tech-Program-Project-Mgr_2638281-1) |
+| Micron | Engineer, ELV Commissioning | Sanand - 303C - Facilities/Construction, India | 0 yr | likely < ₹18L | 2026-12-09 | [apply](https://micron.wd1.myworkdayjobs.com/External/job/Sanand---303C---FacilitiesConstruction-India/Engineer--ELV-Commissioning_JR118470-1) |
+
 ## 2026-12-10 — 3 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
