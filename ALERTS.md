@@ -4,6 +4,13 @@
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
 |---|---|---|---|---|---|---|
+| Salesforce | Software Engineering AMTS | India - Hyderabad India - Bangalore | not stated | ≥ ₹24L | 2026-12-12 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580) |
+| Salesforce | Software Engineering AMTS | India - Bangalore India - Hyderabad | not stated | ≥ ₹24L | 2026-12-12 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116) |
+
+## 2026-12-12 — 2 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
 | Google | software engineer securityprivacy | India | not stated | ≥ ₹24L | undated | [apply](https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-securityprivacy) |
 | Microsoft | Software Engineer (Microsoft L59 base ~14-22L (total higher)) | India, Karnataka, Bangalore | 1 yr | ₹18–24L | 2026-12-11 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556913319) |
 
