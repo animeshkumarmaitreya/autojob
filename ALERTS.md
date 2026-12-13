@@ -1,5 +1,12 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-13 — 2 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| Blackrock | Associate - Analytics Engineer, Workplace Data & Insights | Gurugram, India | not stated | likely < ₹18L | 2026-12-10 | [apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Associate--Data-Engineer-Workplace-Data---Insights_R266668) |
+| Deutsche Bank | Associate Engineer | Pune - Business Bay | not stated | likely < ₹18L | 2026-12-12 | [apply](https://db.wd3.myworkdayjobs.com/DBWebSite/job/Pune---Business-Bay/Engineer--AS_R0449228) |
+
 ## 2026-12-12 — 2 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
