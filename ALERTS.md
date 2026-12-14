@@ -1,5 +1,11 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-14 — 1 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| Amazon | SDE I Intern, Amazon University Talent Acquisition (Amazon SDE-1 base ~19-22L (total higher)) | Bengaluru, Karnataka, IND India | not stated | ₹18–24L | 2026-12-14 | [apply](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) |
+
 ## 2026-12-13 — 2 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
