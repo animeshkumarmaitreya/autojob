@@ -1,5 +1,11 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-17 — 1 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| Blackrock | Associate, Front-end Developer | Mumbai, India | not stated | likely < ₹18L | 2026-12-17 | [apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Mumbai-India/Associate--Full-Stack-Engineer_R260054) |
+
 ## 2026-12-14 — 1 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
