@@ -1,5 +1,13 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-18 — 3 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| PayPal | Software Engineer | Bangalore, Karnataka, India | 1 yr | ₹18–24L | 2026-12-18 | [apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139513) |
+| PayPal | Software Engineer, Fullstack | Chennai, Tamil Nadu, India | 1 yr | ₹18–24L | 2026-12-17 | [apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1) |
+| PayPal | Software Engineer, iOS | Bangalore, Karnataka, India Chennai, Tamil Nadu, India | 1 yr | ₹18–24L | 2026-12-17 | [apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495) |
+
 ## 2026-12-17 — 1 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
