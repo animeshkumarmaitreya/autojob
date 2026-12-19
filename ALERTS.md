@@ -1,5 +1,11 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-19 — 1 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| PayPal | Software Engineer, iOS | Bangalore, Karnataka, India Chennai, Tamil Nadu, India | 1 yr | ₹18–24L | 2026-12-15 | [apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1) |
+
 ## 2026-12-18 — 3 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
