@@ -1,5 +1,11 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-20 — 1 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| Target | Engineer - Target India | L4, Manyata Embassy Business Park, Racenahali & Nagawara Vil | 1 yr | likely < ₹18L | 2026-12-16 | [apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000482679) |
+
 ## 2026-12-19 — 1 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
