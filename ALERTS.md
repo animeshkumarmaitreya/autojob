@@ -1,5 +1,12 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-21 — 2 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| JPMorgan | Quant Analytics Associate - Cards | Bengaluru, Karnataka, India; Mumbai, Maharashtra, India | not stated | likely < ₹18L | 2026-12-21 | [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773697) |
+| Target | Engineer - Target India | Bangalore,India | 1 yr | likely < ₹18L | 2026-12-21 | [apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Engineer---Target-India_R0000483462) |
+
 ## 2026-12-20 — 1 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
