@@ -1,5 +1,11 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-23 — 1 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| PayPal | Software Engineer | Chennai, Tamil Nadu, India | 1 yr | ₹18–24L | 2026-12-22 | [apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731) |
+
 ## 2026-12-21 — 2 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
