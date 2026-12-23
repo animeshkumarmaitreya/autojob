@@ -1,5 +1,12 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-23 — 2 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| PayPal | Software Engineer | Bangalore, Karnataka, India Chennai, Tamil Nadu, India | 1 yr | ₹18–24L | 2026-12-23 | [apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1) |
+| Accenture | Custom Software Engineer | Bengaluru | 1 yr | likely < ₹18L | 2026-12-22 | [apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5991630-S2080077) |
+
 ## 2026-12-23 — 1 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
