@@ -1,5 +1,11 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-24 — 1 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| Thomson Reuters | Automation and AI Developer | India, Bengaluru, Karnataka India, Hyderabad, Telangana | 1 yr | likely < ₹18L | 2026-12-24 | [apply](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Bengaluru-Karnataka/Automation-and-AI-Developer_JREQ199610) |
+
 ## 2026-12-23 — 2 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
