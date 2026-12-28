@@ -1,5 +1,11 @@
 # Job alerts — India entry-level SDE
 
+## 2026-12-28 — 1 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| Oracle | Application Software Engineer 1 | India; BENGALURU, KARNATAKA, India | not stated | ₹18–24L | 2026-12-28 | [apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354416) |
+
 ## 2026-12-24 — 1 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
