@@ -1,5 +1,11 @@
 # Job alerts — India entry-level SDE
 
+## 2027-01-02 — 1 new
+
+| Company | Role | Location | Min exp | Pay tier | Posted | Link |
+|---|---|---|---|---|---|---|
+| PayPal | Software Engineer | Bangalore, Karnataka, India | 1 yr | ₹18–24L | 2026-12-30 | [apply](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138466) |
+
 ## 2026-12-28 — 1 new
 
 | Company | Role | Location | Min exp | Pay tier | Posted | Link |
